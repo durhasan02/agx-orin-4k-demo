@@ -8,7 +8,7 @@ A Jetson AGX Orin finds people in 4K drone video at 30 FPS and streams the resul
 
 ![Close crop of the same frame with small people marked in the surf](images/small-people.jpg)
 
-*The same frame at its original size, not enlarged. The people marked here are about 20 to 50 pixels tall.*
+*A crop of the same frame with no enlargement. Open the image to see it at full size. In the 4K frame, the people marked here are about 20 to 50 pixels tall.*
 
 ## Finding the smallest people
 
@@ -35,4 +35,4 @@ Power is the sum of three onboard sensor readings and leaves out the memory supp
 
 ---
 
-[Durhasan Yazğan](https://github.com/durhasan02) · Developed together with [Ahmet Güldaş](https://github.com/guldasahmet), who has [his own page](https://github.com/guldasahmet/jetson-4k-demo) on this work. Spikedge internship, 2026. Demonstration images and measurements only. The source code remains private.
+[Durhasan Yazğan](https://github.com/durhasan02) · Developed together with [Ahmet Güldaş](https://github.com/guldasahmet), who also has [a page on this work](https://github.com/guldasahmet/jetson-4k-demo). Spikedge internship, 2026. Demonstration images and measurements only. The source code remains private.
